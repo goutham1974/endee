@@ -1,0 +1,4 @@
+flask
+streamlit
+sentence-transformers
+endee
